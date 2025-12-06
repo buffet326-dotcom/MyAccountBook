@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "description": "Salary",
+        "amount": 5000,
+        "type": "income",
+        "date": "2025-12-01"
+    },
+    {
+        "id": 2,
+        "description": "Groceries",
+        "amount": 150,
+        "type": "expense",
+        "date": "2025-12-02"
+    },
+    {
+        "id": 3,
+        "description": "Electricity Bill",
+        "amount": 80,
+        "type": "expense",
+        "date": "2025-12-03"
+    }
+]
